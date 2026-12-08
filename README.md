@@ -1,0 +1,10 @@
+# AI Build Log
+
+Hi, I'm Negin, a business development and marketing professional building apps with AI. My main tools are Claude Code, Expo / React Native, and Supabase.
+
+This repository is my public, day-by-day log of the apps and AI tools I build and research: what I studied, what I shipped, and what's next. It also hosts a growing [catalog of useful Claude Code / Agent Skills](skills/README.md).
+
+## Log
+
+- [2026-12-08 — Dev environment check + content research](logs/2026/2026-12-08.md)
+- [2026-12-07 — Reverse-engineering a fintech reel → building Dara](logs/2026/2026-12-07.md)
