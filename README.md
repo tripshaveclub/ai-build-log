@@ -6,6 +6,7 @@ This repository is my public, day-by-day log of the apps and AI tools I build an
 
 ## Log
 
+- [2026-12-10 — Skill picks](logs/2026/2026-12-10.md)
 - [2026-12-09 — Skill picks](logs/2026/2026-12-09.md)
 - [2026-12-08 — Dev environment check + content research](logs/2026/2026-12-08.md)
 - [2026-12-07 — Reverse-engineering a fintech reel → building Dara](logs/2026/2026-12-07.md)
