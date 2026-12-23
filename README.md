@@ -6,6 +6,7 @@ This repository is my public, day-by-day log of the apps and AI tools I build an
 
 ## Log
 
+- [2026-12-22 — Skill picks](logs/2026/2026-12-22.md)
 - [2026-12-21 — Skill picks](logs/2026/2026-12-21.md)
 - [2026-12-20 — Skill picks](logs/2026/2026-12-20.md)
 - [2026-12-19 — Skill picks](logs/2026/2026-12-19.md)
